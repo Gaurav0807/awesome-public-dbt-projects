@@ -36,6 +36,7 @@ A curated list of awesome public dbt projects that the community can learn from.
 - [Cal-ITP](https://github.com/cal-itp/data-infra/) - California Integrated Travel Project.
 - [CalData](https://github.com/cagov/data-infrastructure) - CalData's data infrastructure.
 - [Dagster Open Platform](https://github.com/dagster-io/dagster-open-platform) - Dagster Lab's open-source data platform.
+- [Fleet Tracking Data Pipeline](https://github.com/Gaurav0807/fleet-tracking-data-pipeline) - Production-grade serverless data engineering project processing real-time vehicle telemetry (GPS, fuel, speed) using S3, Lambda, SNS/SQS, dbt on Athena, and Terraform with a Bronze-Silver-Gold architecture.
 
 ## Contribution Guidelines
 
